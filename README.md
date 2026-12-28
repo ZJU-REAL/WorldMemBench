@@ -1,5 +1,6 @@
 <div align="center">
   <h1>WorldMemBench: A Comprehensive Benchmark for<br>Memory of Video World Models</h1>
+  <p><strong>ICLR 2027</strong></p>
 </div>
 
 <div align="center">
@@ -27,6 +28,7 @@
 
 ## News
 
+- [2026/12] 🎉 WorldMemBench has been accepted to **ICLR 2027**!
 - [2026/10/13] Our [paper](https://arxiv.org/abs/2610.19063) is available on arXiv.
 - [2026/10/09] Our [evaluation code](#quick-start) is released.
 - [2026/10/09] Our [inference results](https://huggingface.co/datasets/rescuerz/WorldMemBench) are available on Hugging Face.
