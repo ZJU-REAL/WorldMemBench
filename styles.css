@@ -35,7 +35,7 @@ img, video { max-width: 100%; }
 .section-index { display: block; color: #303035; font-size: 12px; font-weight: 760; letter-spacing: .17em; text-transform: uppercase; }
 .cover h1 { margin: 0 0 11px; font-size: clamp(68px, 8.7vw, 128px); line-height: 1.02; letter-spacing: -.075em; font-weight: 780; background: linear-gradient(95deg, #a99cf9 12%, #6caafa 53%, #29bfdf 92%); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .cover-subtitle { max-width: 850px; margin: 0 auto 14px; color: #f3f5fc; font-size: clamp(21px, 2.2vw, 31px); line-height: 1.26; letter-spacing: -.035em; font-weight: 510; }
-.cover-venue { margin: 0 0 17px; color: #b6ddff; font-size: clamp(23px, 2vw, 28px); line-height: 1.2; font-weight: 700; letter-spacing: .045em; text-shadow: 0 2px 8px rgba(0,0,0,.5); }
+.cover-venue { margin: 0 0 17px; color: #ffd36b; font-size: clamp(29px, 2.6vw, 36px); line-height: 1.15; font-weight: 750; letter-spacing: .035em; text-shadow: 0 2px 8px rgba(0,0,0,.65); }
 .authors { max-width: 1020px; margin: 0 auto 9px; color: #f7f8fc; font-size: 16px; font-weight: 560; line-height: 1.65; }
 .authors sup, .affiliations sup { font-size: 11px; }
 .affiliations { margin: 0 0 32px; color: #e1e6f0; font-size: 14px; }
@@ -198,7 +198,7 @@ tbody th { font-weight: 640; }
   .cover-content { padding-top: 72px; padding-bottom: 0; }
   .cover h1 { font-size: clamp(49px, 11vw, 75px); }
   .cover-subtitle { margin-bottom: 12px; font-size: 21px; }
-  .cover-venue { margin-bottom: 14px; font-size: 22px; }
+  .cover-venue { margin-bottom: 14px; font-size: 27px; }
   .authors { font-size: 12px; line-height: 1.5; }
   .affiliations { margin-bottom: 23px; font-size: 11px; }
   .cover-actions { gap: 8px; }
