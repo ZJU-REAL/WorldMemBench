@@ -1,6 +1,6 @@
 <div align="center">
   <h1>WorldMemBench: A Comprehensive Benchmark for<br>Memory of Video World Models</h1>
-  <p><strong>ICLR 2027</strong></p>
+  <h2>ICLR 2027</h2>
 </div>
 
 <div align="center">
